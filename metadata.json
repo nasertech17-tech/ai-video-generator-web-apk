@@ -1,0 +1,6 @@
+{
+  "name": "ReelCraft",
+  "description": "Mobile-first AI video generator studio with text-to-video, image-to-video, tiered pricing and credits, PWA support, and Android APK packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
